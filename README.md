@@ -9,7 +9,7 @@ Independent AI builder in Hong Kong & Beijing. I explore practical AI agents, lo
 - **Applied vertical products**: Turning messy public signals into clear tools for travel planning, content workflows, and market research.
 - **Agent-first ecosystems & trust boundaries**: Exploring MCP workflows, developer tooling, and local permission controls built for agents.
 
-Alongside product work, I join AI agent security and standards discussions at [OpenSSF (#64)](https://github.com/ossf/ai-ml-security/issues/64), [OASIS CoSAI (#410)](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/issues/410), [Linux Foundation AAIF (#61)](https://github.com/aaif/wg-security-and-privacy/issues/61) ([PR #60](https://github.com/aaif/wg-security-and-privacy/pull/60), [PR #4](https://github.com/aaif/wg-attestation-and-evidence/pull/4)), [OWASP (#862)](https://github.com/GenAI-Security-Project/agent-control-standard/issues/862), and [IETF WIMSE (#191)](https://github.com/ietf-wg-wimse/draft-ietf-wimse-aims/issues/191#issuecomment-8018050968).
+Alongside product work, I contribute empirical testing and spec feedback to open agent standards including [Google A2A (#2728)](https://github.com/a2aproject/A2A/pull/2728), [W3C WebMCP (#441)](https://github.com/webmachinelearning/webmcp/issues/441), [MCP (#25)](https://github.com/modelcontextprotocol/experimental-ext-file-uploads/pull/25), [OASIS CoSAI (#410)](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/issues/410), [Linux Foundation AAIF (#61)](https://github.com/aaif/wg-security-and-privacy/issues/61), [IETF draft-he-04](https://datatracker.ietf.org/doc/draft-he-agentproto-verifier-evidence/04/), and [OpenSSF (#64)](https://github.com/ossf/ai-ml-security/issues/64).
 
 ## Links
 
